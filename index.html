@@ -362,7 +362,7 @@ const ok=(t,r)=>{const v=t.ix===14?titles(r):r[t.ix],th=sh(t,r);return t.op==='>
 const SEMI={'2017':[['W','E'],['S','M']],'2018':[['E','M'],['W','S']],'2019':[['S','M'],['W','E']],'2021':[['S','M'],['W','E']],'2022':[['M','S'],['W','E']],'2023':[['W','M'],['S','E']],'2024':[['E','W'],['M','S']],'2025':[['S','W'],['E','M']],'2026':[['M','W'],['E','S']]};
 const RU={'2017':'Gonzaga 1','2018':'Michigan 3','2019':'Texas Tech 3','2021':'Gonzaga 1','2022':'North Carolina 8','2023':'San Diego St. 5','2024':'Purdue 1','2025':'Houston 1','2026':'Connecticut 2'};
 const TM={v:4.6},NP={v:35};
-const yl=y=>Y[y].live?y+' (Projections)':y;
+const yl=y=>y;
 const lab=x=>nm(x.r[0])+(sd(x.r[0])?' ('+sd(x.r[0])+')':'');
 const BB=['Duke','North Carolina','Kansas','UCLA','Kentucky','UConn'];
 const imm=r=>K.some(k=>k.imm&&k.tests.every(t=>ok(t,r)));
