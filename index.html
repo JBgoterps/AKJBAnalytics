@@ -298,7 +298,7 @@ animation:tkFlow 7s linear infinite;box-shadow:0 4px 14px rgba(70,50,130,.35);te
 
 <div class="ab-sec"><div><h3>Good to know</h3></div><div>
 <p>Scores compare teams under the rules shown. They do not guarantee what happens on the court.</p>
-<p>The 2027 numbers are projections built from current KenPom data (as of December 7th) and will move as the season goes on. Data comes from KenPom and the Internet Archive for older seasons.</p></div></div>
+<p>The 2027 numbers are projections built from current KenPom data (as of December 6th) and will move as the season goes on. Data comes from KenPom and the Internet Archive for older seasons.</p></div></div>
 </section>
 <div id="tip" role="tooltip"></div><footer class="foot">Data gathered from <a href="https://kenpom.com" target="_blank" rel="noopener noreferrer">KenPom</a>. Historical data gathered using Internet Archive. Created via Claude Code.</footer><script>
 
@@ -606,7 +606,7 @@ function openBK(){
   el.innerHTML='<div class="bk-card bkc" role="dialog" aria-modal="true" aria-labelledby="bkT"><div class="bk-hd"><div><h2 id="bkT">Bracketology</h2><small></small></div><button type="button" class="bk-x" aria-label="Close bracketology">×</button></div><div class="bk-bd" tabindex="0"></div></div>';
   el.addEventListener('click',e=>{if(e.target===el||e.target.closest('.bk-x'))closeBK()});document.body.appendChild(el)}
  const B=bkBuild(spY==='2027'?BK27:SP,spCf(),76,spY==='2027'?BK_AQ27:null);
- el.querySelector('small').textContent=spY==='2027'?'2027 Season projection · as of December 7th':`${spY+' Season'} projection · built from the Projected Seeds in the HURLEY Rankings`;
+ el.querySelector('small').textContent=spY==='2027'?'2027 Season projection · as of December 6th':`${spY+' Season'} projection · built from the Projected Seeds in the HURLEY Rankings`;
  el.querySelector('.bk-bd').innerHTML=bkHtml(B);
  if(!el._lk){el._lk=1;const go=e=>{const c=e.target.closest('[data-sp]');if(c&&el.contains(c)){spLast=c;openSP(c.dataset.sp)}};el.addEventListener('click',go);el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){if(e.target.closest('[data-sp]')){e.preventDefault();go(e)}}})}
 el.querySelector('.bk-bd').scrollTop=0;
@@ -671,7 +671,7 @@ o+=rowHtml(x)}
 $('#rows').innerHTML=o||'<div class="note">No team matches that search.</div>';fitNames();
 const gnote=model==='champ'?'gold marks the actual champion, not the top scorer. Ties are broken by the better offense rank.':'gold marks the four actual semifinalists. Scores are capped at the maximum in the settings (6). A dynasty team (2 or more national titles in the previous 5 seasons) wins ties over any other team. Otherwise ties go to the better seed. A team with a pace of 70.1 or more goes last among the teams tied with it, unless another tied team is also too fast (then seed decides). Teams with a net rating over 35 take only half of the pace and defense penalties. Teams still tied share a rank (T-). Ranks are within each region, not overall.';
 const chips=model==='ff'?'<div class="rchips">Rows are tinted by tournament region: '+Object.keys(RN).map(k=>`<span class="rgp rgp${k}">${RN[k]}</span>`).join(' ')+' (teams that missed the tournament have no tint). This model covers 2017 onward.</div>':'';
-$('#note').innerHTML=`${chips}${yl(cur)}: ${Y[cur].live?'this is a projection from current KenPom data (as of December 7th). Projected seeds for the whole field (lines 1 to 16) come from the HURLEY Rankings and the bracketology, and they count in the seed rules. Regions are not used for 2027, so teams are ranked across the whole field. Strength of schedule and losses come from the current KenPom data, which is still a small early-season sample, and the Pac-12 counts as a non-power conference. Ties are broken by the better offense rank in the champion model and by net rank in the Semifinal model.':gnote} Showing ${shown} of ${R.length} teams (gold teams are always shown). Parentheses show tournament seed. Change arrows compare each team's rank with the default rules. Bar scale is shared across years.${['2012','2013','2014','2015','2016'].includes(cur)?` In ${cur} the sheet lists a different rating scale, so net ratings here are offense rating minus defense rating.`:''}`}
+$('#note').innerHTML=`${chips}${yl(cur)}: ${Y[cur].live?'this is a projection from current KenPom data (as of December 6th). Projected seeds for the whole field (lines 1 to 16) come from the HURLEY Rankings and the bracketology, and they count in the seed rules. Regions are not used for 2027, so teams are ranked across the whole field. Strength of schedule and losses come from the current KenPom data, which is still a small early-season sample, and the Pac-12 counts as a non-power conference. Ties are broken by the better offense rank in the champion model and by net rank in the Semifinal model.':gnote} Showing ${shown} of ${R.length} teams (gold teams are always shown). Parentheses show tournament seed. Change arrows compare each team's rank with the default rules. Bar scale is shared across years.${['2012','2013','2014','2015','2016'].includes(cur)?` In ${cur} the sheet lists a different rating scale, so net ratings here are offense rating minus defense rating.`:''}`}
 controls();draw();
 </script><script>
 (function(){const b=document.getElementById('ball');if(!b)return;const svg=b.firstElementChild;
