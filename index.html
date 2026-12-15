@@ -180,6 +180,55 @@ animation:tkFlow 7s linear infinite;box-shadow:0 4px 14px rgba(70,50,130,.35);te
 .bk-g{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:6px;padding:4px 8px;font-size:12.5px}.bk-gl{font-size:11px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
 .bk-ul{margin:0;padding-left:20px;font-size:13px}.bk-ul li{margin-bottom:6px}
 .bk-card.bkc{width:min(2200px,100%)}.spt.bkw{min-width:0}.spt.bkw th:nth-child(1){width:90px}.spt.bkw th:nth-child(2){width:auto}.spt.bkw td{padding:6px 8px}.spt.bkw td.c0.bk-fo{font-size:13px;line-height:1.2;padding:6px 4px;}.spt.bkw td.bk-fo{font-size:14px;line-height:1.15;color:var(--mut,inherit)}.spt.bkw td.c0{font-size:34px;width:90px}.spt.bkw th:nth-child(2){text-align:center}.spt.bkw .bk-c.spt.bkw td.bkl{text-align:center;white-space:normal}.spt.bkw .bk-lt{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0;overflow:visible}.spt.bkw .bk-c{font-size:19px;padding:8px 12px 8px 22px;gap:8px;width:250px;box-sizing:border-box;justify-content:space-between}.spt.bkw .bk-cn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.spt.bkw .bk-c em{flex:none;font-size:13px}.spt.bkw tbody tr{background:none;cursor:default}.spt.bkw tbody tr:hover{background:none}.spt.bkw tbody td:first-child{box-shadow:none;padding-left:8px}.spt.bkw tbody tr:nth-child(odd){background:color-mix(in srgb,var(--ink) 4%,transparent)}.bk-bd{padding:10px 16px 14px}.bk-bd .bk-mx{margin:0 0 8px}.bk-bd .spwrap{max-height:none}.spt.bkt{min-width:520px}.spt.bkt th:nth-child(3),.spt.bkt td:nth-child(3){text-align:left}.spt.bkt td.sn{white-space:nowrap}.spt.bkt.bkg th:nth-child(2),.spt.bkt.bkg td:nth-child(2){text-align:left}.spt.bkt thead th{position:static}.spt.bkt tbody tr[data-sp]{cursor:pointer}.spt.bkt tbody tr:not([data-sp]){cursor:default}.spt.bkt tbody tr:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}.bk-bd .spfn{margin:8px 2px 0}
+/* Bracketology: each seed line is its own box, and all of them fit on screen at once */
+#bk{padding:8px}
+.bk-card.bkc{height:calc(100vh - 16px);height:calc(100dvh - 16px);max-height:none}
+.bkc .bk-hd{padding:8px 16px}.bkc .bk-hd h2{font-size:20px}.bkc .bk-hd small{margin-top:1px}
+.bkc .bk-bd{display:flex;flex-direction:column;flex:1 1 auto;min-height:0;padding:6px 12px 8px}
+.bkc .bk-bd .bk-mx{margin:0 0 6px;font-size:13px}
+.bkc .bk-bd .spfn{margin:5px 2px 0;font-size:11.5px}
+.bkc .bk-ul{font-size:11.5px;margin-top:4px!important}.bkc .bk-ul li{margin-bottom:2px}
+.bkx-g{--bkf:clamp(10.5px,min(.88vw,2.1vh),16px);flex:1 0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(min-content,1fr)) auto;gap:8px}
+.bkx{display:flex;flex-direction:row;min-width:0;border:1px solid var(--line);border-radius:10px;background:var(--bg);overflow:hidden}
+.bkx-h{flex:none;display:flex;flex-direction:column;justify-content:center;align-items:center;width:clamp(34px,3vw,50px);padding:2px;background:var(--panel);border-right:1px solid var(--line)}
+.bkx-h b{font-size:clamp(20px,3.6vh,34px);line-height:1;font-weight:800}
+.bkx-h span{display:none}
+.bkx-t{flex:1;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:center;gap:4px 5px;padding:5px}
+.bkx-o{grid-column:span 2}.bkx-o .bkx-h{width:clamp(48px,4vw,68px)}.bkx-o .bkx-h b{font-size:11px;line-height:1.15;font-weight:700;text-align:center}.bkx-o .bkx-t{grid-template-columns:repeat(4,minmax(0,1fr))}
+.bkx-t .bk-c{flex:initial;min-width:0;justify-content:space-between;gap:3px;font-size:var(--bkf);padding:3px 5px 3px 14px}
+.bkx-t .bk-cn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.bkx-t .bk-c em{font-size:calc(var(--bkf)*.72)}
+.bkx-t{grid-auto-rows:minmax(min-content,1fr);align-content:stretch}
+.bkx-t .bk-c{align-self:stretch}
+.bkx-s6 .bk-c{font-size:calc(var(--bkf)*1.1)}.bkx-s4 .bk-c{font-size:calc(var(--bkf)*1.22)}
+.bkx-s6 .bk-c em{font-size:calc(var(--bkf)*.8)}.bkx-s4 .bk-c em{font-size:calc(var(--bkf)*.88)}
+.bkx-s4 .bkx-h b{font-size:clamp(22px,4.2vh,40px)}
+.bk-nc{display:flex;flex-direction:column;justify-content:center;min-width:0;flex:1;gap:1px}
+.bk-hs{font-size:calc(var(--bkf)*.78);line-height:1.1;font-weight:500;opacity:.78;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bk-hs b{font-weight:700;opacity:1}
+.bkx-s4 .bk-cn,.bkx-s6 .bk-cn{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;line-height:1.08;overflow:hidden;text-overflow:clip}
+@media(max-height:760px){
+.bkc .bk-hd{padding:4px 14px}.bkc .bk-hd h2{font-size:17px}.bkc .bk-hd small{font-size:11px;margin-top:0}
+.bkc .bk-bd{padding:4px 10px 6px}.bkc .bk-bd .bk-mx{margin:0 0 3px;font-size:12px}
+.bkx-g{--bkf:clamp(10px,min(.88vw,1.95vh),16px);gap:5px}
+.bkx-t{gap:2px 5px;padding:3px 5px}.bkx-t .bk-c{padding:1px 6px 1px 15px}
+.bkc .bk-bd .spfn,.bkc .bk-ul{font-size:10.5px;margin-top:3px}.bkc .bk-ul{margin-top:2px!important}.bkc .bk-ul li{margin-bottom:0}
+}
+@media(max-width:900px){
+.bkc .bk-bd{padding:4px 6px 6px}
+.bkx-g{--bkf:10px;grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:auto;gap:3px}
+.bkx{border-radius:7px}.bkx-h,.bkx-o .bkx-h{width:34px}
+.bkx-h b{font-size:16px}.bkx-o .bkx-h b{font-size:8px}
+.bkx-o{grid-column:auto}
+.bkx-t,.bkx-o .bkx-t{grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;padding:2px 3px}
+.bkc .bk-hd{padding:5px 12px}.bkc .bk-hd h2{font-size:18px}.bkc .bk-bd .bk-mx{margin:0 0 3px;font-size:12px}
+.bkx-g{gap:2px}.bkx-t .bk-c{padding-top:1px;padding-bottom:1px}
+.bkx-t .bk-c{padding:2px 3px 2px 11px;gap:2px;box-shadow:inset 3px 0 0 var(--c1),inset 6px 0 0 var(--c2)}
+.bkx-t .bk-c em{font-size:7.5px}
+.bkc .bk-bd .spfn,.bkc .bk-ul{font-size:10px}
+}
+@media(max-width:900px){.bk-hs{display:none}.bkx-s4 .bk-cn,.bkx-s6 .bk-cn{display:block;white-space:nowrap;-webkit-line-clamp:unset;text-overflow:ellipsis}.bkx-s6 .bk-c,.bkx-s4 .bk-c{font-size:var(--bkf)}.bkx-s6 .bk-c em,.bkx-s4 .bk-c em{font-size:7.5px}.bkx-t{grid-auto-rows:auto;align-content:center}.bkx-t .bk-c{align-self:auto}.bkx-s4 .bkx-h b{font-size:16px}}
+@media(max-width:600px){.bkx-t .bk-c em{display:none}.bkx-t .bk-c{--bkf:10.5px;padding-right:2px}}
 @media(max-width:760px){.bk-regs,.bk-ff,.bk-gs{grid-template-columns:1fr}}
 #mm{position:fixed;inset:0;z-index:30;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(10,14,28,.55);overflow:auto}
 #mm.on{display:flex}
@@ -593,20 +642,22 @@ function bkSlot(s,l){return `<div class="bk-sl${s.game?' bk-gm':''}">`+s.teams.m
 function bkHtml(B){
  const R=B.R;
  const cc=t=>{let c=[t.c1,t.c2];try{if(!t.ex){const k=COLORS[norm(t.n)]||COLORS[norm({UConn:'Connecticut','Ole Miss':'Mississippi'}[t.n]||'')];if(k)c=k}}catch(e){}return `--c1:#${c[0]};--c2:#${c[1]};`};
- const chip=t=>t.ph?`<span class="bk-c bk-tbd">${t.n}<em>#${t.ts}</em></span>`:`<span class="bk-c${t.ex||!t.sr?'':' bk-lk'}" style="${cc(t)}"${t.cf?` title="${bkN(t.n)} (${t.cf})"`:''}${t.ex||!t.sr?'':` data-sp="${t.sr}" tabindex="0" role="button" aria-label="${bkN(t.n)}: open HURLEY details"`}><span class="bk-cn${t.champ?' bkb':''}">${bkN(t.n)}</span>${t.ts?`<em>#${t.ts}</em>`:''}</span>`;
- const rows=[];for(let l=1;l<=16;l++){const sl=[];for(let g=0;g<4;g++){const x=R[g][l];if(x)sl.push(x)}sl.sort((a,b)=>a.ts-b.ts);
-  rows.push(`<tr><td class="c0">${l}</td><td class="bkl"><div class="bk-lt">${[].concat(...sl.map(x=>x.teams)).sort((a,b)=>a.ts-b.ts).map(chip).join('')}</div></td></tr>`)}
+ const hsc=t=>{if(t.ex||!t.sr)return null;const r=SP.find(x=>x[0]===t.sr);return r&&r[8]!=null?r[8]:null};
+ const chip=(t,h)=>t.ph?`<span class="bk-c bk-tbd">${t.n}<em>#${t.ts}</em></span>`:`<span class="bk-c${t.ex||!t.sr?'':' bk-lk'}" style="${cc(t)}"title="${bkN(t.n)}${t.cf?` (${t.cf})`:''}"${t.ex||!t.sr?'':` data-sp="${t.sr}" tabindex="0" role="button" aria-label="${bkN(t.n)}: open HURLEY details"`}>${h&&hsc(t)!=null?'<span class="bk-nc">':''}<span class="bk-cn${t.champ?' bkb':''}">${bkN(t.n)}</span>${h&&hsc(t)!=null?`<span class="bk-hs">HURLEY <b>${Number(hsc(t)).toFixed(1)}</b></span></span>`:''}${t.ts?`<em>#${t.ts}</em>`:''}</span>`;
+ const bx=[];for(let l=1;l<=16;l++){const sl=[];for(let g=0;g<4;g++){const x=R[g][l];if(x)sl.push(x)}
+  const tm=[].concat(...sl.map(x=>x.teams)).sort((a,b)=>a.ts-b.ts);
+  bx.push(`<section class="bkx${tm.length<=4?' bkx-s4':tm.length<=6?' bkx-s6':''}" aria-label="Seed ${l}"><div class="bkx-h"><b>${l}</b><span>Seed</span></div><div class="bkx-t">${tm.map(x=>chip(x,tm.length<=4)).join('')}</div></section>`)}
  const fcol=n=>{const k=norm(n);return COLORS[k]||COLORS[k.replace('state','st')]||['888888','FFFFFF']};
  const fxo=a=>a.map(n=>{const c=fcol(n);return{n,c1:c[0],c2:c[1],ex:true,cf:null,champ:0}});
- [['First Four Out',BK_F4X27],['Next Four Out',BK_N4X27]].forEach(([t,a])=>{if(a.length)rows.push(`<tr><td class="c0 bk-fo">${t}</td><td class="bkl"><div class="bk-lt">${fxo(a).map(chip).join('')}</div></td></tr>`)});
- const tbl='<div class="spwrap"><table class="spt bkt bkw"><thead><tr><th scope="col">Seed</th><th scope="col">Teams (overall seed)</th></tr></thead><tbody>'+rows.join('')+'</tbody></table></div>';
+ [['First Four Out',BK_F4X27],['Next Four Out',BK_N4X27]].forEach(([t,a])=>{if(a.length)bx.push(`<section class="bkx bkx-o" aria-label="${t}"><div class="bkx-h"><b>${t}</b></div><div class="bkx-t">${fxo(a).map(x=>chip(x)).join('')}</div></section>`)});
+ const tbl='<div class="bkx-g">'+bx.join('')+'</div>';
  return `<p class="bk-mx"><b>As of December 14, 2026</b> · See how other projections compare: <a href="http://www.bracketmatrix.com/" target="_blank" rel="noopener noreferrer">Bracket Matrix ↗</a></p>${tbl}<p class="spfn">Bold teams are projected conference champions. Select a team for HURLEY details. Hover a team for its conference.</p>`+
  `<ul class="bk-ul" style="margin-top:8px"><li><b>Field:</b> ${B.total} teams. ${B.real-B.aqN} come from the HURLEY Rankings' Projected Seeds; ${B.aqN?`the other ${B.aqN} are projected automatic qualifiers from the other conferences.`:`the other ${B.ph} spots are placeholders for conference champions not yet known.`}</li>`+
  `<li><b>Seed list:</b> teams are ordered by projected seed line, then HURLEY rank. The # beside each name is its true seed on that list.</li></ul>`}
 function openBK(){
  let el=$('#bk');
  if(!el){el=document.createElement('div');el.id='bk';
-  el.innerHTML='<div class="bk-card bkc" role="dialog" aria-modal="true" aria-labelledby="bkT"><div class="bk-hd"><div><h2 id="bkT">Bracketology</h2><small></small></div><button type="button" class="bk-x" aria-label="Close bracketology">×</button></div><div class="bk-bd" tabindex="0"></div></div>';
+  el.innerHTML='<div class="bk-card bkc" role="dialog" aria-modal="true" aria-labelledby="bkT"><div class="bk-hd"><div><h2 id="bkT">AKJB Bracketology</h2><small></small></div><button type="button" class="bk-x" aria-label="Close AKJB Bracketology">×</button></div><div class="bk-bd" tabindex="0"></div></div>';
   el.addEventListener('click',e=>{if(e.target===el||e.target.closest('.bk-x'))closeBK()});document.body.appendChild(el)}
  const B=bkBuild(spY==='2027'?BK27:SP,spCf(),76,spY==='2027'?BK_AQ27:null);
  el.querySelector('small').textContent=spY==='2027'?'2027 Season projection · as of December 14th':`${spY+' Season'} projection · built from the Projected Seeds in the HURLEY Rankings`;
